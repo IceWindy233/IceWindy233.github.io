@@ -1,9 +1,12 @@
 ---
-title: "网络安全学习（5）：AWVS"
+title: 网络安全学习（5）：AWVS
 published: 2023-03-19T01:10:26+08:00
-category: "网络安全"
-tags: ["渗透测试", "安全工具"]
+category: 网络安全
+tags:
+  - 渗透测试
+  - 安全工具
 draft: false
+publish: true
 ---
 
 Acunetix Web Vulnerability Scanner（简称AWVS）是一款知名的网络漏洞扫描工具，是一个针对web服务的扫描工具。
