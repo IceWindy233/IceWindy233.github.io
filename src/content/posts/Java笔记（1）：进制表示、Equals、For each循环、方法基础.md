@@ -1,9 +1,11 @@
 ---
-title: "Java笔记（1）：进制表示、Equals、For each循环、方法基础"
+title: Java笔记（1）：进制表示、Equals、For each循环、方法基础
 published: 2022-03-07T17:25:15+08:00
-category: "后端与编程语言"
-tags: ["Java"]
+category: 后端与编程语言
+tags:
+  - Java
 draft: false
+publish: true
 ---
 
 ## 进制表示
