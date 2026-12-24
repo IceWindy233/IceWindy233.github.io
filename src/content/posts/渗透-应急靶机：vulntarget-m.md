@@ -1,9 +1,12 @@
 ---
-title: "渗透+应急靶机：vulntarget-m"
+title: 渗透+应急靶机：vulntarget-m
 published: 2025-05-27T19:23:50+08:00
-category: "网络安全"
-tags: ["靶机实战", "蓝队"]
+category: 网络安全
+tags:
+  - 靶机实战
+  - 蓝队
 draft: false
+publish: true
 ---
 
 ## 靶机拓扑图及配置
