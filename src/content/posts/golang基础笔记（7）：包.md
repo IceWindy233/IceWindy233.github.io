@@ -1,9 +1,11 @@
 ---
-title: "golang基础笔记（7）：包"
+title: golang基础笔记（7）：包
 published: 2023-02-06T13:06:01+08:00
-category: "后端与编程语言"
-tags: ["Go"]
+category: 后端与编程语言
+tags:
+  - Go
 draft: false
+publish: true
 ---
 
 ## 包与依赖管理
