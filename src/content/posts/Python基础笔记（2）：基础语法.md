@@ -1,9 +1,11 @@
 ---
-title: "Python基础笔记（2）：基础语法"
+title: Python基础笔记（2）：基础语法
 published: 2023-01-05T01:32:43+08:00
-category: "后端与编程语言"
-tags: ["Python"]
+category: 后端与编程语言
+tags:
+  - Python
 draft: false
+publish: true
 ---
 
 ## 标识符
