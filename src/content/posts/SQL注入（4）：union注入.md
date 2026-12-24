@@ -1,9 +1,12 @@
 ---
-title: "SQL注入（4）：union注入"
+title: SQL注入（4）：union注入
 published: 2023-04-02T16:40:32+08:00
-category: "网络安全"
-tags: ["Web安全", "SQL注入"]
+category: 网络安全
+tags:
+  - Web安全
+  - SQL注入
 draft: false
+publish: true
 ---
 
 在我们上一笔记中，我们作出了一次最基础的UNION注入，我们需要用UNION注入来获取一些更有用的信息。
