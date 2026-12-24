@@ -1,9 +1,12 @@
 ---
-title: "Vuejs开发入门（1）：创建应用与插值表达式"
+title: Vuejs开发入门（1）：创建应用与插值表达式
 published: 2023-03-24T09:31:53+08:00
-category: "前端开发"
-tags: ["Vue", "JavaScript"]
+category: 前端开发
+tags:
+  - Vue
+  - JavaScript
 draft: false
+publish: true
 ---
 
 开发入门的代码示例来源于
