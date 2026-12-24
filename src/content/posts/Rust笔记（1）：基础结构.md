@@ -1,9 +1,11 @@
 ---
-title: "Rust基础笔记（1）：基础结构"
+title: Rust基础笔记（1）：基础结构
 published: 2022-12-04T23:13:01+08:00
-category: "后端与编程语言"
-tags: ["Rust"]
+category: 后端与编程语言
+tags:
+  - Rust
 draft: false
+publish: true
 ---
 
 ## 序
