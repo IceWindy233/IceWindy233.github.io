@@ -1,9 +1,11 @@
 ---
-title: "golang基础笔记（2）：程序结构"
+title: golang基础笔记（2）：程序结构
 published: 2023-01-18T15:57:25+08:00
-category: "后端与编程语言"
-tags: ["Go"]
+category: 后端与编程语言
+tags:
+  - Go
 draft: false
+publish: true
 ---
 
 ## Hello World!
