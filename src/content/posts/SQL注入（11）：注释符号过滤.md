@@ -1,9 +1,12 @@
 ---
-title: "SQL注入（11）：注释符号过滤"
+title: SQL注入（11）：注释符号过滤
 published: 2023-05-05T16:46:35+08:00
-category: "网络安全"
-tags: ["Web安全", "SQL注入"]
+category: 网络安全
+tags:
+  - Web安全
+  - SQL注入
 draft: false
+publish: true
 ---
 
 在我们注入的过程中，会遇到一些措施或者WAF对我们的注入进行拦截或者是使其失效。因此我们还需要了解如何绕过一些对我们SQL注入进行拦截的方法。

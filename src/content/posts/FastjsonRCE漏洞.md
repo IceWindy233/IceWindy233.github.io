@@ -1,9 +1,12 @@
 ---
-title: "Fastjson RCE漏洞"
+title: Fastjson RCE漏洞
 published: 2025-04-20T10:06:35+08:00
-category: "网络安全"
-tags: ["Java安全", "漏洞分析"]
+category: 网络安全
+tags:
+  - Java安全
+  - 漏洞分析
 draft: false
+publish: true
 ---
 
 ## Fastjson漏洞

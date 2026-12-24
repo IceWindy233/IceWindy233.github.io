@@ -1,9 +1,11 @@
 ---
-title: "Java笔记（11）：比较器、集合、Lambda表达式"
+title: Java笔记（11）：比较器、集合、Lambda表达式
 published: 2022-06-07T14:50:52+08:00
-category: "后端与编程语言"
-tags: ["Java"]
+category: 后端与编程语言
+tags:
+  - Java
 draft: false
+publish: true
 ---
 
 ## 比较器

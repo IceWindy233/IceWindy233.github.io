@@ -1,9 +1,11 @@
 ---
-title: "JavaScript学习笔记（1）：隐性转换、值与引用、for-in与for-of、数组"
+title: JavaScript学习笔记（1）：隐性转换、值与引用、for-in与for-of、数组
 published: 2022-01-12T11:15:53+08:00
-category: "前端开发"
-tags: ["JavaScript"]
+category: 前端开发
+tags:
+  - JavaScript
 draft: false
+publish: true
 ---
 
 

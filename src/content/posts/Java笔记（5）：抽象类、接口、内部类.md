@@ -1,9 +1,11 @@
 ---
-title: "Java笔记（5）：抽象类、接口、内部类"
+title: Java笔记（5）：抽象类、接口、内部类
 published: 2022-03-23T15:26:48+08:00
-category: "后端与编程语言"
-tags: ["Java"]
+category: 后端与编程语言
+tags:
+  - Java
 draft: false
+publish: true
 ---
 
 ## 面向对象（三）

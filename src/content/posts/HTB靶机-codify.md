@@ -1,9 +1,12 @@
 ---
-title: "HTB靶机-codify"
+title: HTB靶机-codify
 published: 2023-11-12T14:58:08+08:00
-category: "网络安全"
-tags: ["靶机实战", "渗透测试"]
+category: 网络安全
+tags:
+  - 靶机实战
+  - 渗透测试
 draft: false
+publish: true
 ---
 
 ## 连接并检查稳定性

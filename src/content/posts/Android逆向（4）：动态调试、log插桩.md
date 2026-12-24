@@ -1,9 +1,12 @@
 ---
-title: "Android逆向（4）：动态调试、log插桩"
+title: Android逆向（4）：动态调试、log插桩
 published: 2025-07-29T14:51:20+08:00
-category: "网络安全"
-tags: ["移动安全", "Android逆向"]
+category: 网络安全
+tags:
+  - 移动安全
+  - Android逆向
 draft: false
+publish: true
 ---
 
 ## 动态调试

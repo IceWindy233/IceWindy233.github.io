@@ -1,9 +1,11 @@
 ---
-title: "Manjaro和ArchLinux下安装VirtualBox过程以及踩坑"
+title: Manjaro和ArchLinux下安装VirtualBox过程以及踩坑
 published: 2023-03-17T10:56:55+08:00
-category: "工程与效率"
-tags: ["Linux"]
+category: 工程与效率
+tags:
+  - Linux
 draft: false
+publish: true
 ---
 
 安装VirtualBox时，遇到一个启动虚拟机卡在20%的问题。翻了ArchLinux的BBS和Wiki，可算找到了解决方案，疑似是11代Intel的锅。

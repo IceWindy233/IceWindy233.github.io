@@ -1,9 +1,11 @@
 ---
-title: "Java笔记（7）：反射"
+title: Java笔记（7）：反射
 published: 2022-03-31T14:45:10+08:00
-category: "后端与编程语言"
-tags: ["Java"]
+category: 后端与编程语言
+tags:
+  - Java
 draft: false
+publish: true
 ---
 
 ## 反射

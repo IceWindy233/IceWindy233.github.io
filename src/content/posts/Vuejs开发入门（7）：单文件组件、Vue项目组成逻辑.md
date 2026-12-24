@@ -1,9 +1,12 @@
 ---
-title: "Vuejs开发入门（7）：Vue项目组成逻辑"
+title: Vuejs开发入门（7）：Vue项目组成逻辑
 published: 2023-03-27T19:49:12+08:00
-category: "前端开发"
-tags: ["Vue", "JavaScript"]
+category: 前端开发
+tags:
+  - Vue
+  - JavaScript
 draft: false
+publish: true
 ---
 
 ## Vue的项目逻辑

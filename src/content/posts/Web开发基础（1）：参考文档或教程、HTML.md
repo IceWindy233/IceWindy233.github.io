@@ -1,9 +1,11 @@
 ---
-title: "Web开发基础（1）：参考文档或教程、HTML"
+title: Web开发基础（1）：参考文档或教程、HTML
 published: 2022-08-30T15:51:53+08:00
-category: "前端开发"
-tags: ["HTML"]
+category: 前端开发
+tags:
+  - HTML
 draft: false
+publish: true
 ---
 
 ## 参考文档or教程

@@ -1,9 +1,11 @@
 ---
-title: "golang基础笔记（8）：接口"
+title: golang基础笔记（8）：接口
 published: 2023-02-06T16:06:01+08:00
-category: "后端与编程语言"
-tags: ["Go"]
+category: 后端与编程语言
+tags:
+  - Go
 draft: false
+publish: true
 ---
 
 ## 接口

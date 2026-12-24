@@ -1,9 +1,11 @@
 ---
-title: "golang实用技巧（1）：option模式封装构造函数"
+title: golang实用技巧（1）：option模式封装构造函数
 published: 2023-02-03T16:11:25+08:00
-category: "后端与编程语言"
-tags: ["Go"]
+category: 后端与编程语言
+tags:
+  - Go
 draft: false
+publish: true
 ---
 
 **文章思路来源：**【优雅封装Go结构体构造函数】 https://www.bilibili.com/video/BV1ky4y1d7eT/?share_source=copy_web&vd_source=09bd1be8229f31f9b1fe4359ac7315ac

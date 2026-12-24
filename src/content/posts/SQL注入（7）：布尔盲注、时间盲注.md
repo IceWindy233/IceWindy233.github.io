@@ -1,9 +1,12 @@
 ---
-title: "SQL注入（7）：布尔盲注、时间盲注"
+title: SQL注入（7）：布尔盲注、时间盲注
 published: 2023-04-12T00:05:39+08:00
-category: "网络安全"
-tags: ["Web安全", "SQL注入"]
+category: 网络安全
+tags:
+  - Web安全
+  - SQL注入
 draft: false
+publish: true
 ---
 
 ## 盲注

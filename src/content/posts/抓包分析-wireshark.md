@@ -1,9 +1,12 @@
 ---
-title: "抓包分析-wireshark"
+title: 抓包分析-wireshark
 published: 2023-03-22T16:15:06+08:00
-category: "网络安全"
-tags: ["流量分析", "安全工具"]
+category: 网络安全
+tags:
+  - 流量分析
+  - 安全工具
 draft: false
+publish: true
 ---
 
 WireShark是一个网络封包分析软件，可以直接与网卡进行数据报文交互。是一个非常强大的抓包工具。

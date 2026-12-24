@@ -1,9 +1,12 @@
 ---
-title: "Android逆向（1）：APK文件结构、基础修改"
+title: Android逆向（1）：APK文件结构、基础修改
 published: 2025-07-19T19:53:10+08:00
-category: "网络安全"
-tags: ["移动安全", "Android逆向"]
+category: 网络安全
+tags:
+  - 移动安全
+  - Android逆向
 draft: false
+publish: true
 ---
 
 ## APK文件结构

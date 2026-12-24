@@ -1,9 +1,12 @@
 ---
-title: "Powershell渗透测试工具-Nishang"
+title: Powershell渗透测试工具-Nishang
 published: 2023-07-30T13:11:37+08:00
-category: "网络安全"
-tags: ["渗透测试", "安全工具"]
+category: 网络安全
+tags:
+  - 渗透测试
+  - 安全工具
 draft: false
+publish: true
 ---
 
 Nishang是一个针对Powershell的渗透测试工具，集成了框架、脚本和各种Payload，包括了下载和执行、键盘记录、DNS、延时命令等脚本。

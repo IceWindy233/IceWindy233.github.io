@@ -1,9 +1,12 @@
 ---
-title: "Android逆向（3）：四大组件、Activity、弹窗定位、布局优化"
+title: Android逆向（3）：四大组件、Activity、弹窗定位、布局优化
 published: 2025-07-22T10:49:35+08:00
-category: "网络安全"
-tags: ["移动安全", "Android逆向"]
+category: 网络安全
+tags:
+  - 移动安全
+  - Android逆向
 draft: false
+publish: true
 ---
 
 ## 广告类型

@@ -1,9 +1,12 @@
 ---
-title: "Vuejs开发入门（3）：key、v-show、computed"
+title: Vuejs开发入门（3）：key、v-show、computed
 published: 2023-03-25T20:18:51+08:00
-category: "前端开发"
-tags: ["Vue", "JavaScript"]
+category: 前端开发
+tags:
+  - Vue
+  - JavaScript
 draft: false
+publish: true
 ---
 
 ## filter

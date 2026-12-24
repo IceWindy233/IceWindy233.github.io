@@ -1,9 +1,11 @@
 ---
-title: "golang基础笔记（10）：反射"
+title: golang基础笔记（10）：反射
 published: 2023-02-09T15:45:18+08:00
-category: "后端与编程语言"
-tags: ["Go"]
+category: 后端与编程语言
+tags:
+  - Go
 draft: false
+publish: true
 ---
 
 ## 反射介绍

@@ -1,9 +1,11 @@
 ---
-title: "golang基础笔记（6）：结构体"
+title: golang基础笔记（6）：结构体
 published: 2023-02-01T18:39:43+08:00
-category: "后端与编程语言"
-tags: ["Go"]
+category: 后端与编程语言
+tags:
+  - Go
 draft: false
+publish: true
 ---
 
 Go语言中没有“类”的概念，也不支持“类”的继承等面向对象的概念，它通过结构体的内嵌再配合接口比一般面向对象具有更高的扩展性和灵活性。

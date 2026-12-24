@@ -1,9 +1,12 @@
 ---
-title: "SQL注入判断数据库类型"
+title: SQL注入判断数据库类型
 published: 2025-07-18T22:09:35+08:00
-category: "网络安全"
-tags: ["Web安全", "SQL注入"]
+category: 网络安全
+tags:
+  - Web安全
+  - SQL注入
 draft: false
+publish: true
 ---
 
 ## 基于报错信息判断

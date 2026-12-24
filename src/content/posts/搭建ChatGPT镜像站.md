@@ -1,9 +1,12 @@
 ---
-title: "搭建ChatGPT镜像站"
+title: 搭建ChatGPT镜像站
 published: 2023-04-11T18:03:30+08:00
-category: "AI 与大模型"
-tags: ["AI应用", "自建服务"]
+category: AI 与大模型
+tags:
+  - AI应用
+  - 自建服务
 draft: false
+publish: true
 ---
 
 ## 需要准备的东西

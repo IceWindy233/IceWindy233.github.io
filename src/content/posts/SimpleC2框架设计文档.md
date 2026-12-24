@@ -1,9 +1,12 @@
 ---
-title: "SimpleC2框架设计文档"
+title: SimpleC2框架设计文档
 published: 2025-11-09T14:47:59+08:00
-category: "网络安全"
-tags: ["红队", "安全开发"]
+category: 网络安全
+tags:
+  - 红队
+  - 安全开发
 draft: false
+publish: true
 ---
 
 ## SimpleC2 框架设计文档

@@ -1,9 +1,12 @@
 ---
-title: "SQL注入（10）：POST注入"
+title: SQL注入（10）：POST注入
 published: 2023-04-22T14:45:55+08:00
-category: "网络安全"
-tags: ["Web安全", "SQL注入"]
+category: 网络安全
+tags:
+  - Web安全
+  - SQL注入
 draft: false
+publish: true
 ---
 
 ## POST提交注入

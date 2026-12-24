@@ -1,9 +1,11 @@
 ---
-title: "GCC、GDB食用方法"
+title: GCC、GDB食用方法
 published: 2022-03-06T17:21:40+08:00
-category: "后端与编程语言"
-tags: ["C/C++"]
+category: 后端与编程语言
+tags:
+  - C/C++
 draft: false
+publish: true
 ---
 
 ## GCC

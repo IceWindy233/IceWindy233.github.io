@@ -1,9 +1,12 @@
 ---
-title: "smb利用-vulnhub靶机WestWild v1.1"
+title: smb利用-vulnhub靶机WestWild v1.1
 published: 2023-12-10T11:15:51+08:00
-category: "网络安全"
-tags: ["靶机实战", "渗透测试"]
+category: 网络安全
+tags:
+  - 靶机实战
+  - 渗透测试
 draft: false
+publish: true
 ---
 
 下载地址：https://www.vulnhub.com/entry/westwild-11,338/

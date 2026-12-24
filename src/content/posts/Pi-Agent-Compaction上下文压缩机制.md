@@ -1,9 +1,11 @@
 ---
-title: "Pi Agent Compaction 压缩机制"
+title: Pi Agent Compaction 压缩机制
 published: 2026-09-22T15:01:44+08:00
-category: "AI 与大模型"
-tags: ["AI Agent"]
+category: AI 与大模型
+tags:
+  - AI-Agent
 draft: false
+publish: true
 ---
 
 # Pi Agent Compaction 上下文压缩机制

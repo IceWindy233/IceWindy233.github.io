@@ -1,9 +1,12 @@
 ---
-title: "SQL注入（5）：extractValue、updateXml报错注入"
+title: SQL注入（5）：extractValue、updateXml报错注入
 published: 2023-04-06T19:50:55+08:00
-category: "网络安全"
-tags: ["Web安全", "SQL注入"]
+category: 网络安全
+tags:
+  - Web安全
+  - SQL注入
 draft: false
+publish: true
 ---
 
 ## 报错注入

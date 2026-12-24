@@ -1,9 +1,12 @@
 ---
-title: "Vuejs开发入门（6）：v-on、methods、$emit"
+title: Vuejs开发入门（6）：v-on、methods、$emit
 published: 2023-03-27T16:02:32+08:00
-category: "前端开发"
-tags: ["Vue", "JavaScript"]
+category: 前端开发
+tags:
+  - Vue
+  - JavaScript
 draft: false
+publish: true
 ---
 
 我们这里继续使用蛋老师的例子

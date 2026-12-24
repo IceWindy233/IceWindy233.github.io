@@ -1,9 +1,12 @@
 ---
-title: "SQL注入（8）：sql注入文件上传"
+title: SQL注入（8）：sql注入文件上传
 published: 2023-04-12T17:21:06+08:00
-category: "网络安全"
-tags: ["Web安全", "SQL注入"]
+category: 网络安全
+tags:
+  - Web安全
+  - SQL注入
 draft: false
+publish: true
 ---
 
 除了在页面查询数据库内容外，SQL注入还有另外一种利用方式：利用MySQL在服务器的写权限，上传我们的文件，以达到拿到Web Shell的目的。

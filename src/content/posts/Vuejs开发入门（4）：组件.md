@@ -1,9 +1,12 @@
 ---
-title: "Vuejs开发入门（4）：组件"
+title: Vuejs开发入门（4）：组件
 published: 2023-03-26T14:19:03+08:00
-category: "前端开发"
-tags: ["Vue", "JavaScript"]
+category: 前端开发
+tags:
+  - Vue
+  - JavaScript
 draft: false
+publish: true
 ---
 
 在Vue的createApp方法中，除了`data(){}`存放映射到页面的值、`computed`存放方法，还有一个属性`template`，这个属性说白了就是用来写HTML文件的。

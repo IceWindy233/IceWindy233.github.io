@@ -1,9 +1,11 @@
 ---
-title: "SQL Server笔记（1）"
+title: SQL Server笔记（1）
 published: 2022-10-12T23:31:57+08:00
-category: "后端与编程语言"
-tags: ["数据库"]
+category: 后端与编程语言
+tags:
+  - 数据库
 draft: false
+publish: true
 ---
 
 该笔记的所观看的视频为[Timothy Liu](https://www.youtube.com/user/waspec)的"SQL速通"

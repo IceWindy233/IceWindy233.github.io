@@ -1,9 +1,12 @@
 ---
-title: "SQL注入（2）：判断注入类型、闭合方式"
+title: SQL注入（2）：判断注入类型、闭合方式
 published: 2023-03-30T15:27:51+08:00
-category: "网络安全"
-tags: ["Web安全", "SQL注入"]
+category: 网络安全
+tags:
+  - Web安全
+  - SQL注入
 draft: false
+publish: true
 ---
 
 ## 注入点
