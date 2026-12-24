@@ -1,9 +1,12 @@
 ---
-title: "工作流自动化平台n8n"
+title: 工作流自动化平台n8n
 published: 2025-08-25T15:20:27+08:00
-category: "工程与效率"
-tags: ["自动化", "自建服务"]
+category: 工程与效率
+tags:
+  - 自动化
+  - 自建服务
 draft: false
+publish: true
 ---
 
 ## Dokcer部署
