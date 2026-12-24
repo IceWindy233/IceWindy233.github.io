@@ -2,7 +2,13 @@
 
 @layer components {
     .card-base {
-        @apply rounded-[var(--radius-large)] overflow-hidden bg-[var(--card-bg)] transition;
+        @apply rounded-[var(--radius-large)] overflow-hidden bg-[var(--card-bg)] backdrop-blur-md border border-[var(--card-border)] shadow-[0_4px_24px_-6px_rgba(0,0,0,0.06)] dark:shadow-[0_10px_32px_-8px_rgba(0,0,0,0.5)] transition;
+    }
+    .navbar-glass {
+        @apply bg-[var(--navbar-bg)] backdrop-blur-xl border border-[var(--card-border)] shadow-[0_8px_30px_-8px_rgba(0,0,0,0.12)] dark:shadow-[0_12px_36px_-8px_rgba(0,0,0,0.55)];
+    }
+    .post-card {
+        @apply transition-all duration-300 hover:-translate-y-0.5 hover:border-[var(--card-border-hover)] hover:shadow-[0_12px_32px_-8px_rgba(0,0,0,0.12)] dark:hover:shadow-[0_16px_40px_-10px_rgba(0,0,0,0.65)];
     }
     h1, h2, h3, h4, h5, h6, p, a, span, li, ul, ol, blockquote, code, pre, table, th, td, strong {
         @apply transition;
@@ -149,4 +155,15 @@
         color: var(--codeblock-bg);
     }
   }
+}
+
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+:root.dark body {
+    background-image: radial-gradient(ellipse 80% 45% at 50% -5%, oklch(0.45 0.16 var(--hue) / 0.14), transparent 70%);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
 }

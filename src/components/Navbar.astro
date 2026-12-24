@@ -21,24 +21,23 @@ let links: NavBarLink[] = navBarConfig.links.map(
 );
 ---
 <div id="navbar" class="z-50 onload-animation">
-    <div class="absolute h-8 left-0 right-0 -top-8 bg-[var(--card-bg)] transition"></div> <!-- used for onload animation -->
     <div class:list={[
         className,
-        "card-base !overflow-visible max-w-[var(--page-width)] h-[4.5rem] !rounded-t-none mx-auto flex items-center justify-between px-4"]}>
-        <a href={url('/')} class="btn-plain scale-animation rounded-lg h-[3.25rem] px-5 font-bold active:scale-95">
-            <div class="flex flex-row text-[var(--primary)] items-center text-md">
-                <Icon name="material-symbols:home-outline-rounded" class="text-[1.75rem] mb-1 mr-2" />
+        "navbar-glass !overflow-visible max-w-[var(--page-width)] h-[3.85rem] mt-2.5 rounded-2xl mx-2 md:mx-auto flex items-center justify-between px-3 md:px-5 transition"]}>
+        <a href={url('/')} class="btn-plain scale-animation rounded-xl h-[2.85rem] px-3.5 md:px-4 active:scale-95">
+            <div class="flex flex-row items-center tracking-tight font-semibold text-[1.05rem] text-neutral-900 dark:text-neutral-100">
+                <span class="w-2.5 h-2.5 rounded-full bg-[var(--primary)] shadow-[0_0_10px_var(--primary)] mr-2.5 inline-block shrink-0"></span>
                 {siteConfig.title}
             </div>
         </a>
-        <div class="hidden md:flex">
+        <div class="hidden md:flex items-center gap-0.5">
             {links.map((l) => {
                 return <a aria-label={l.name} href={l.external ? l.url : url(l.url)} target={l.external ? "_blank" : null}
-                          class="btn-plain scale-animation rounded-lg h-11 font-bold px-5 active:scale-95"
+                          class="btn-plain scale-animation rounded-xl h-10 font-medium text-[0.95rem] px-4 active:scale-95"
                 >
                     <div class="flex items-center">
                         {l.name}
-                        {l.external && <Icon name="fa6-solid:arrow-up-right-from-square" class="text-[0.875rem] transition -translate-y-[1px] ml-1 text-black/[0.2] dark:text-white/[0.2]"></Icon>}
+                        {l.external && <Icon name="fa6-solid:arrow-up-right-from-square" class="text-[0.8rem] transition -translate-y-[1px] ml-1 text-black/[0.25] dark:text-white/[0.25]"></Icon>}
                     </div>
                 </a>;
             })}

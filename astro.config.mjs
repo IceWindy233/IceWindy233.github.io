@@ -57,6 +57,23 @@ export default defineConfig({
 		}),
 		expressiveCode({
 			themes: [expressiveCodeConfig.theme, expressiveCodeConfig.theme],
+			shiki: {
+				langAlias: {
+					Java: "java",
+					PYTHON: "python",
+					Python: "python",
+					Shell: "bash",
+					zshrc: "bash",
+					".zshrc": "bash",
+					HTML: "html",
+					PHP: "php",
+					JavaScript: "javascript",
+					GO: "go",
+					mysql: "sql",
+					postgresql: "sql",
+					mssql: "sql",
+				},
+			},
 			plugins: [
 				pluginCollapsibleSections(),
 				pluginLineNumbers(),

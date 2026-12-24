@@ -57,6 +57,19 @@ const mainPanelTop = siteConfig.banner.enable
                   src={siteConfig.banner.src} position={siteConfig.banner.position}
     >
     </ImageWrapper>
+    <div class="pointer-events-none absolute inset-x-0 top-0 h-28 z-20 bg-gradient-to-b from-black/45 via-black/15 to-transparent"></div>
+    <div class="pointer-events-none absolute inset-x-0 bottom-0 h-[55%] z-20"
+         style="background: linear-gradient(to bottom, transparent 0%, color-mix(in oklch, var(--page-bg) 45%, transparent) 55%, color-mix(in oklch, var(--page-bg) 88%, transparent) 84%, var(--page-bg) 100%);">
+    </div>
+    <div id="banner-hero-title" class="pointer-events-none absolute inset-x-0 bottom-[6.25rem] z-30 hidden md:flex flex-col items-center text-center px-6">
+        <h1 class="text-4xl lg:text-[2.75rem] font-bold tracking-tight text-white drop-shadow-[0_4px_20px_rgba(0,0,0,0.75)]">
+            {siteConfig.title}
+        </h1>
+        <div class="w-10 h-[2px] rounded-full bg-[var(--primary)] my-2.5 shadow-[0_0_12px_var(--primary)]"></div>
+        <p class="text-sm lg:text-base tracking-[0.22em] uppercase text-white/85 font-medium drop-shadow-[0_2px_12px_rgba(0,0,0,0.8)]">
+            {siteConfig.subtitle}
+        </p>
+    </div>
 </div>}
 
 <!-- Main content -->
