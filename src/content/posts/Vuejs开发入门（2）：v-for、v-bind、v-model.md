@@ -1,9 +1,12 @@
 ---
-title: "Vuejs开发入门（2）：v-for、v-bind、v-model"
+title: Vuejs开发入门（2）：v-for、v-bind、v-model
 published: 2023-03-24T10:00:53+08:00
-category: "前端开发"
-tags: ["Vue", "JavaScript"]
+category: 前端开发
+tags:
+  - Vue
+  - JavaScript
 draft: false
+publish: true
 ---
 
 ```shell
