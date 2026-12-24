@@ -1,9 +1,11 @@
 ---
-title: "一些AiAgent开发随手笔记"
+title: 一些AiAgent开发随手笔记
 published: 2026-07-22T15:03:45+08:00
-category: "AI 与大模型"
-tags: ["AI Agent"]
+category: AI 与大模型
+tags:
+  - AI-Agent
 draft: false
+publish: true
 ---
 
 ## RAG系统如何处理Word、PDF
