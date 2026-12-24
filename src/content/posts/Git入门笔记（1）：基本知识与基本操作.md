@@ -1,9 +1,11 @@
 ---
-title: "Git入门笔记（1）：基本知识与基本操作"
+title: Git入门笔记（1）：基本知识与基本操作
 published: 2022-04-19T17:07:36+08:00
-category: "工程与效率"
-tags: ["Git"]
+category: 工程与效率
+tags:
+  - Git
 draft: false
+publish: true
 ---
 
 ## Git入门笔记（一）
