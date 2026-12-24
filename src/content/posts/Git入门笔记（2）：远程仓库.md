@@ -1,9 +1,11 @@
 ---
-title: "Git入门笔记（2）：远程仓库"
+title: Git入门笔记（2）：远程仓库
 published: 2022-04-22T17:06:02+08:00
-category: "工程与效率"
-tags: ["Git"]
+category: 工程与效率
+tags:
+  - Git
 draft: false
+publish: true
 ---
 
 ## Git入门笔记（二）
