@@ -1,9 +1,11 @@
 ---
-title: "信息安全工程师软考（9）：VPN技术原理及应用"
+title: 信息安全工程师软考（9）：VPN技术原理及应用
 published: 2025-08-07T14:34:08+08:00
-category: "软考与认证"
-tags: ["信息安全工程师"]
+category: 软考与认证
+tags:
+  - 信息安全工程师
 draft: false
+publish: true
 ---
 
 ## VPN概述
