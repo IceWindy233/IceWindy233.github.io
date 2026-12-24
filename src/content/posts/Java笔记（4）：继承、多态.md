@@ -1,9 +1,11 @@
 ---
-title: "Java笔记（4）：继承、多态"
+title: Java笔记（4）：继承、多态
 published: 2022-03-17T16:47:42+08:00
-category: "后端与编程语言"
-tags: ["Java"]
+category: 后端与编程语言
+tags:
+  - Java
 draft: false
+publish: true
 ---
 
 ## 面向对象（二）
