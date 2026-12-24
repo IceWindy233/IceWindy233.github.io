@@ -1,9 +1,11 @@
 ---
-title: "minivllm学习记录（1）：张量、自回归、推理引擎"
+title: minivllm学习记录（1）：张量、自回归、推理引擎
 published: 2026-10-27T15:03:55+08:00
-category: "AI 与大模型"
-tags: ["LLM推理"]
+category: AI 与大模型
+tags:
+  - LLM推理
 draft: false
+publish: true
 ---
 
 # 张量就是数表
