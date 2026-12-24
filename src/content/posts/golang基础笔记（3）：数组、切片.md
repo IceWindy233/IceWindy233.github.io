@@ -1,8 +1,8 @@
 ---
 title: "golang基础笔记（3）：数组、切片"
 published: 2023-01-27T18:12:05+08:00
-category: "Golang"
-tags: ["Golang", "基础"]
+category: "后端与编程语言"
+tags: ["Go"]
 draft: false
 ---
 

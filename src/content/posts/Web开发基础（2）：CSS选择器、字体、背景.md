@@ -1,8 +1,8 @@
 ---
 title: "Web开发基础（2）：CSS选择器、字体、背景"
 published: 2022-10-20T18:22:43+08:00
-category: "Web开发"
-tags: ["CSS", "Web三板斧"]
+category: "前端开发"
+tags: ["CSS"]
 draft: false
 ---
 

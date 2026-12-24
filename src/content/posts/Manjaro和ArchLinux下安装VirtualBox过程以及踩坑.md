@@ -1,8 +1,8 @@
 ---
 title: "Manjaro和ArchLinux下安装VirtualBox过程以及踩坑"
 published: 2023-03-17T10:56:55+08:00
-category: "Linux"
-tags: ["Linux", "问题解决"]
+category: "工程与效率"
+tags: ["Linux"]
 draft: false
 ---
 

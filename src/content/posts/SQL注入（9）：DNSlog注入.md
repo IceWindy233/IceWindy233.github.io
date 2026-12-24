@@ -2,7 +2,7 @@
 title: "SQL注入（9）：DNSlog注入"
 published: 2023-04-17T23:12:46+08:00
 category: "网络安全"
-tags: ["网络安全", "SQL注入"]
+tags: ["Web安全", "SQL注入"]
 draft: false
 ---
 

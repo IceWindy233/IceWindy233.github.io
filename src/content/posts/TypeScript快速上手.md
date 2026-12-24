@@ -1,7 +1,7 @@
 ---
 title: "TypeScript快速上手"
 published: 2023-03-28T22:18:48+08:00
-category: "Web开发"
+category: "前端开发"
 tags: ["TypeScript"]
 draft: false
 ---

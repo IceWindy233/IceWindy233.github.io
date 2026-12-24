@@ -1,8 +1,8 @@
 ---
 title: "golang基础笔记（11）：泛型"
 published: 2023-02-10T14:57:25+08:00
-category: "Golang"
-tags: ["Golang", "基础"]
+category: "后端与编程语言"
+tags: ["Go"]
 draft: false
 ---
 

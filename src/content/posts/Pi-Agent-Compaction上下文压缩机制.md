@@ -1,8 +1,8 @@
 ---
 title: "Pi Agent Compaction 压缩机制"
 published: 2026-09-22T15:01:44+08:00
-category: "大模型应用"
-tags: ["Agent", "笔记"]
+category: "AI 与大模型"
+tags: ["AI Agent"]
 draft: false
 ---
 

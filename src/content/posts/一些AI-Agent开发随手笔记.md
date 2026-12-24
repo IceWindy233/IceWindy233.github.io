@@ -1,8 +1,8 @@
 ---
 title: "一些AiAgent开发随手笔记"
 published: 2026-07-22T15:03:45+08:00
-category: "大模型应用"
-tags: ["Agent", "笔记"]
+category: "AI 与大模型"
+tags: ["AI Agent"]
 draft: false
 ---
 

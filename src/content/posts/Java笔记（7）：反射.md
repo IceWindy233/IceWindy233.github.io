@@ -1,8 +1,8 @@
 ---
 title: "Java笔记（7）：反射"
 published: 2022-03-31T14:45:10+08:00
-category: "Java"
-tags: ["Java", "基础"]
+category: "后端与编程语言"
+tags: ["Java"]
 draft: false
 ---
 

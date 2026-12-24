@@ -1,8 +1,8 @@
 ---
 title: "minivllm学习记录（1）：张量、自回归、推理引擎"
 published: 2026-10-27T15:03:55+08:00
-category: "大模型应用"
-tags: ["LLM推理引擎", "笔记"]
+category: "AI 与大模型"
+tags: ["LLM推理"]
 draft: false
 ---
 

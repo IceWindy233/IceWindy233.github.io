@@ -2,7 +2,7 @@
 title: "polar靶场2023冬季个人挑战赛writeup-web"
 published: 2023-12-09T15:54:33+08:00
 category: "网络安全"
-tags: ["网络安全", "CTF"]
+tags: ["CTF", "Web安全"]
 draft: false
 ---
 

@@ -2,7 +2,7 @@
 title: "SQL注入（3）：一次简单的注入过程"
 published: 2023-03-30T22:03:47+08:00
 category: "网络安全"
-tags: ["网络安全", "SQL注入"]
+tags: ["Web安全", "SQL注入"]
 draft: false
 ---
 

@@ -2,7 +2,7 @@
 title: "URLDNS反序列化利用链"
 published: 2025-05-09T16:53:19+08:00
 category: "网络安全"
-tags: ["网络安全", "Java安全"]
+tags: ["Java安全", "漏洞分析"]
 draft: false
 ---
 

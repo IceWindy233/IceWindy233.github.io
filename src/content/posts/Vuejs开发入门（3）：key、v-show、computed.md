@@ -1,8 +1,8 @@
 ---
 title: "Vuejs开发入门（3）：key、v-show、computed"
 published: 2023-03-25T20:18:51+08:00
-category: "Web开发"
-tags: ["JavaScript", "Vuejs"]
+category: "前端开发"
+tags: ["Vue", "JavaScript"]
 draft: false
 ---
 

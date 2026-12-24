@@ -2,7 +2,7 @@
 title: "Powershell渗透测试工具-Nishang"
 published: 2023-07-30T13:11:37+08:00
 category: "网络安全"
-tags: ["网络安全", "工具"]
+tags: ["渗透测试", "安全工具"]
 draft: false
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Java笔记零碎补充（2）：包装类、单例、代码块"
 published: 2022-04-29T13:58:36+08:00
-category: "Java"
-tags: ["Java", "基础"]
+category: "后端与编程语言"
+tags: ["Java"]
 draft: false
 ---
 

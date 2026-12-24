@@ -1,7 +1,7 @@
 ---
 title: "Python基础笔记（1）：简介、环境部署"
 published: 2023-01-03T14:47:33+08:00
-category: "实用技能"
+category: "后端与编程语言"
 tags: ["Python"]
 draft: false
 ---

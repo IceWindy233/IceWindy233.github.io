@@ -2,7 +2,7 @@
 title: "网络工具瑞士军刀-NETCAT"
 published: 2023-07-07T17:02:59+08:00
 category: "网络安全"
-tags: ["网络安全", "工具"]
+tags: ["渗透测试", "安全工具"]
 draft: false
 ---
 

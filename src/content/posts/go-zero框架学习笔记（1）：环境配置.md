@@ -1,8 +1,8 @@
 ---
 title: "go-zero框架学习笔记（1）：环境配置"
 published: 2023-02-25T15:45:13+08:00
-category: "Golang"
-tags: ["Golang", "go-zero"]
+category: "后端与编程语言"
+tags: ["Go", "go-zero"]
 draft: false
 ---
 

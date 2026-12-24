@@ -1,8 +1,8 @@
 ---
 title: "SimpleC2框架设计文档"
 published: 2025-11-09T14:47:59+08:00
-category: "杂项"
-tags: ["开发文档", "文档"]
+category: "网络安全"
+tags: ["红队", "安全开发"]
 draft: false
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "golang实用技巧（1）：option模式封装构造函数"
 published: 2023-02-03T16:11:25+08:00
-category: "Golang"
-tags: ["Golang", "代码技巧"]
+category: "后端与编程语言"
+tags: ["Go"]
 draft: false
 ---
 

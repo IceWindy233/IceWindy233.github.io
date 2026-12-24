@@ -1,8 +1,8 @@
 ---
 title: "minivllm学习记录（2）：Transformer推理基础"
 published: 2026-10-28T14:58:23+08:00
-category: "大模型应用"
-tags: ["LLM推理引擎", "笔记"]
+category: "AI 与大模型"
+tags: ["LLM推理"]
 draft: false
 ---
 

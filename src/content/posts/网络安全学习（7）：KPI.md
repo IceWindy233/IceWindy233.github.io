@@ -2,7 +2,7 @@
 title: "网络安全学习（4）：KPI"
 published: 2023-03-18T16:53:34+08:00
 category: "网络安全"
-tags: ["网络安全", "网络基础"]
+tags: ["网络基础"]
 draft: false
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Python基础笔记（3）：基本数据类型"
 published: 2023-01-09T17:05:31+08:00
-category: "实用技能"
+category: "后端与编程语言"
 tags: ["Python"]
 draft: false
 ---

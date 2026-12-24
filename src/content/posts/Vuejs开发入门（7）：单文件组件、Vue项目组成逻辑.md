@@ -1,8 +1,8 @@
 ---
 title: "Vuejs开发入门（7）：Vue项目组成逻辑"
 published: 2023-03-27T19:49:12+08:00
-category: "Web开发"
-tags: ["JavaScript", "Vuejs"]
+category: "前端开发"
+tags: ["Vue", "JavaScript"]
 draft: false
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Web开发基础（3）：CSS文本、链接、表格、伪类选择器"
 published: 2022-11-09T15:40:12+08:00
-category: "Web开发"
-tags: ["CSS", "Web三板斧"]
+category: "前端开发"
+tags: ["CSS"]
 draft: false
 ---
 

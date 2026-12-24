@@ -2,7 +2,7 @@
 title: "HTB靶机-Bastard"
 published: 2023-07-24T13:15:00+08:00
 category: "网络安全"
-tags: ["网络安全", "靶机"]
+tags: ["靶机实战", "渗透测试"]
 draft: false
 ---
 

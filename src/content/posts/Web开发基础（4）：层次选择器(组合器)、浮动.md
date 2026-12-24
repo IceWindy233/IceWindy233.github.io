@@ -1,8 +1,8 @@
 ---
 title: "Web开发基础（4）：层次选择器(组合器)、浮动"
 published: 2022-11-12T02:17:24+08:00
-category: "Web开发"
-tags: ["CSS", "Web三板斧"]
+category: "前端开发"
+tags: ["CSS"]
 draft: false
 ---
 

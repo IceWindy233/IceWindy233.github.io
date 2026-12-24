@@ -2,7 +2,7 @@
 title: "SQL注入（1）：概述、分类、靶场搭建"
 published: 2023-03-29T20:11:41+08:00
 category: "网络安全"
-tags: ["网络安全", "SQL注入"]
+tags: ["Web安全", "SQL注入"]
 draft: false
 ---
 

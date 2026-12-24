@@ -1,7 +1,7 @@
 ---
 title: "Android逆向（2）：smali基础"
 published: 2025-07-21T11:17:35+08:00
-category: "移动安全"
+category: "网络安全"
 tags: ["移动安全", "Android逆向"]
 draft: false
 ---

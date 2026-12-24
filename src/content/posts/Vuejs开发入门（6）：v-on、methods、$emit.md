@@ -1,8 +1,8 @@
 ---
 title: "Vuejs开发入门（6）：v-on、methods、$emit"
 published: 2023-03-27T16:02:32+08:00
-category: "Web开发"
-tags: ["JavaScript", "Vuejs"]
+category: "前端开发"
+tags: ["Vue", "JavaScript"]
 draft: false
 ---
 

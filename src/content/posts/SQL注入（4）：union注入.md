@@ -2,7 +2,7 @@
 title: "SQL注入（4）：union注入"
 published: 2023-04-02T16:40:32+08:00
 category: "网络安全"
-tags: ["网络安全", "SQL注入"]
+tags: ["Web安全", "SQL注入"]
 draft: false
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Java笔记零碎补充（1）：大数、用var声明局部变量、字符串"
 published: 2022-03-29T15:37:29+08:00
-category: "Java"
-tags: ["Java", "基础"]
+category: "后端与编程语言"
+tags: ["Java"]
 draft: false
 ---
 

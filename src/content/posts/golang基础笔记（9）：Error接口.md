@@ -1,8 +1,8 @@
 ---
 title: "golang基础笔记（9）：Error接口"
 published: 2023-02-09T14:42:01+08:00
-category: "Golang"
-tags: ["Golang", "基础"]
+category: "后端与编程语言"
+tags: ["Go"]
 draft: false
 ---
 

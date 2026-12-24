@@ -1,8 +1,8 @@
 ---
 title: "Java笔记（6）：注解"
 published: 2022-03-24T13:19:55+08:00
-category: "Java"
-tags: ["Java", "基础"]
+category: "后端与编程语言"
+tags: ["Java"]
 draft: false
 ---
 

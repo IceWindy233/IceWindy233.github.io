@@ -1,8 +1,8 @@
 ---
 title: "golang基础笔记（6）：结构体"
 published: 2023-02-01T18:39:43+08:00
-category: "Golang"
-tags: ["Golang", "基础"]
+category: "后端与编程语言"
+tags: ["Go"]
 draft: false
 ---
 

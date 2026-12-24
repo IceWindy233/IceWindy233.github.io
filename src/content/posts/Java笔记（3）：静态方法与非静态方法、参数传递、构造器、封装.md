@@ -1,8 +1,8 @@
 ---
 title: "Java笔记（3）：静态方法与非静态方法、参数传递、构造器、封装"
 published: 2022-03-11T11:46:18+08:00
-category: "Java"
-tags: ["Java", "基础"]
+category: "后端与编程语言"
+tags: ["Java"]
 draft: false
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Java笔记（10）：枚举类与注解"
 published: 2022-05-27T12:18:53+08:00
-category: "Java"
-tags: ["Java", "基础"]
+category: "后端与编程语言"
+tags: ["Java"]
 draft: false
 ---
 

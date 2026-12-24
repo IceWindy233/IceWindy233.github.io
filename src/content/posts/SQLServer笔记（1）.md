@@ -1,8 +1,8 @@
 ---
 title: "SQL Server笔记（1）"
 published: 2022-10-12T23:31:57+08:00
-category: "实用技能"
-tags: ["SQLServer"]
+category: "后端与编程语言"
+tags: ["数据库"]
 draft: false
 ---
 

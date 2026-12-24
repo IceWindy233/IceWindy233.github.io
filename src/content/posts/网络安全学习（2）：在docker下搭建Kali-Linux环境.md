@@ -2,7 +2,7 @@
 title: "渗透测试学习（2）：在docker下搭建Kali-Linux环境"
 published: 2023-03-14T23:09:14+08:00
 category: "网络安全"
-tags: ["网络安全", "工具"]
+tags: ["渗透测试", "Docker"]
 draft: false
 ---
 

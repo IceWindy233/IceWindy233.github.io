@@ -1,8 +1,8 @@
 ---
 title: "Java笔记（2）：数组、三元运算符"
 published: 2022-03-09T11:18:10+08:00
-category: "Java"
-tags: ["Java", "基础"]
+category: "后端与编程语言"
+tags: ["Java"]
 draft: false
 ---
 

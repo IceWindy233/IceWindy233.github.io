@@ -1,8 +1,8 @@
 ---
 title: "Vuejs开发入门（2）：v-for、v-bind、v-model"
 published: 2023-03-24T10:00:53+08:00
-category: "Web开发"
-tags: ["JavaScript", "Vuejs"]
+category: "前端开发"
+tags: ["Vue", "JavaScript"]
 draft: false
 ---
 

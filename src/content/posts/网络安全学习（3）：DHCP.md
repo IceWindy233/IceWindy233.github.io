@@ -2,7 +2,7 @@
 title: "网络安全学习（3）：DHCP"
 published: 2023-03-16T19:50:55+08:00
 category: "网络安全"
-tags: ["网络安全", "网络基础"]
+tags: ["网络基础"]
 draft: false
 ---
 

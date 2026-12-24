@@ -1,8 +1,8 @@
 ---
 title: "Java笔记（4）：继承、多态"
 published: 2022-03-17T16:47:42+08:00
-category: "Java"
-tags: ["Java", "基础"]
+category: "后端与编程语言"
+tags: ["Java"]
 draft: false
 ---
 

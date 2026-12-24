@@ -1,8 +1,8 @@
 ---
 title: "Typora借助Gitee+PicGo-Core实现云图床"
 published: 2022-03-06T15:35:04+08:00
-category: "小服务搭建"
-tags: []
+category: "工程与效率"
+tags: ["效率工具"]
 draft: false
 ---
 

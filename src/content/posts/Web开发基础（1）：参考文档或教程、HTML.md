@@ -1,8 +1,8 @@
 ---
 title: "Web开发基础（1）：参考文档或教程、HTML"
 published: 2022-08-30T15:51:53+08:00
-category: "Web开发"
-tags: ["HTML", "Web三板斧"]
+category: "前端开发"
+tags: ["HTML"]
 draft: false
 ---
 

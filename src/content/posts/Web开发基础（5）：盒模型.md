@@ -1,8 +1,8 @@
 ---
 title: "Web开发基础（5）：盒模型"
 published: 2022-11-17T17:30:56+08:00
-category: "Web开发"
-tags: ["CSS", "Web三板斧"]
+category: "前端开发"
+tags: ["CSS"]
 draft: false
 ---
 

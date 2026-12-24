@@ -1,8 +1,8 @@
 ---
 title: "/etc/docker/deamon.json文件修改后重启Docker服务不生效解决方案"
 published: 2025-04-20T16:12:33+08:00
-category: "Server配置"
-tags: ["ubuntu", "docker"]
+category: "工程与效率"
+tags: ["Docker", "Linux"]
 draft: false
 ---
 

@@ -2,7 +2,7 @@
 title: "Windows内核提权-JuicyPotato"
 published: 2023-07-30T13:18:17+08:00
 category: "网络安全"
-tags: ["网络安全", "工具"]
+tags: ["渗透测试", "安全工具"]
 draft: false
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Java笔记（9）：多线程"
 published: 2022-05-16T22:42:52+08:00
-category: "Java"
-tags: ["Java", "基础"]
+category: "后端与编程语言"
+tags: ["Java"]
 draft: false
 ---
 

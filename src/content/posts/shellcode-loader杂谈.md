@@ -1,8 +1,8 @@
 ---
 title: "shellcode loader杂谈"
 published: 2025-09-28T15:27:10+08:00
-category: "免杀"
-tags: ["免杀"]
+category: "网络安全"
+tags: ["红队", "免杀"]
 draft: false
 ---
 

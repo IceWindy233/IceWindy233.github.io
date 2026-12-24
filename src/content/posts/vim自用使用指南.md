@@ -1,8 +1,8 @@
 ---
 title: "vim自用使用指南"
 published: 2022-11-18T12:23:05+08:00
-category: "实用技能"
-tags: []
+category: "工程与效率"
+tags: ["Vim", "效率工具"]
 draft: false
 ---
 

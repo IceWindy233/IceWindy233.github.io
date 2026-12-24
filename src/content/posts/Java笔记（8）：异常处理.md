@@ -1,8 +1,8 @@
 ---
 title: "Java笔记（8）：异常处理"
 published: 2022-05-10T15:24:50+08:00
-category: "Java"
-tags: ["Java", "基础"]
+category: "后端与编程语言"
+tags: ["Java"]
 draft: false
 ---
 

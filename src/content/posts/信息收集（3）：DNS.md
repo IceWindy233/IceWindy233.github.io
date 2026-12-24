@@ -2,7 +2,7 @@
 title: "信息收集（3）：DNS"
 published: 2023-07-14T13:19:40+08:00
 category: "网络安全"
-tags: ["网络安全", "信息收集"]
+tags: ["渗透测试", "信息收集"]
 draft: false
 ---
 

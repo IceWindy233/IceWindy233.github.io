@@ -1,8 +1,8 @@
 ---
 title: "Vuejs开发入门（4）：组件"
 published: 2023-03-26T14:19:03+08:00
-category: "Web开发"
-tags: ["JavaScript", "Vuejs"]
+category: "前端开发"
+tags: ["Vue", "JavaScript"]
 draft: false
 ---
 

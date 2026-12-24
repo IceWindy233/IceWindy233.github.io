@@ -1,8 +1,8 @@
 ---
 title: "golang基础笔记（4）：Map"
 published: 2023-01-28T17:34:10+08:00
-category: "Golang"
-tags: ["Golang", "基础"]
+category: "后端与编程语言"
+tags: ["Go"]
 draft: false
 ---
 

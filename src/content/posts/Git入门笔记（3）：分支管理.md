@@ -1,7 +1,7 @@
 ---
 title: "Git入门笔记（3）：分支管理"
 published: 2022-04-24T23:07:16+08:00
-category: "实用技能"
+category: "工程与效率"
 tags: ["Git"]
 draft: false
 ---

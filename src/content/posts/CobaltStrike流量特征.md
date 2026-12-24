@@ -2,7 +2,7 @@
 title: "CobaltStrike流量特征"
 published: 2025-06-01T15:46:36+08:00
 category: "网络安全"
-tags: ["网络安全", "蓝队"]
+tags: ["蓝队", "流量分析"]
 draft: false
 ---
 

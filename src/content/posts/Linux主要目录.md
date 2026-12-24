@@ -1,7 +1,7 @@
 ---
 title: "Linux主要目录"
 published: 2022-03-06T17:22:59+08:00
-category: "Linux"
+category: "工程与效率"
 tags: ["Linux"]
 draft: false
 ---

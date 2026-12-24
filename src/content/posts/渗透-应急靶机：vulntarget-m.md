@@ -2,7 +2,7 @@
 title: "渗透+应急靶机：vulntarget-m"
 published: 2025-05-27T19:23:50+08:00
 category: "网络安全"
-tags: ["网络安全", "靶机"]
+tags: ["靶机实战", "蓝队"]
 draft: false
 ---
 
