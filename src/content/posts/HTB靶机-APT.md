@@ -1,9 +1,12 @@
 ---
-title: "HTB靶机-APT"
+title: HTB靶机-APT
 published: 2023-09-24T10:35:17+08:00
-category: "网络安全"
-tags: ["靶机实战", "渗透测试"]
+category: 网络安全
+tags:
+  - 靶机实战
+  - 渗透测试
 draft: false
+publish: true
 ---
 
 ## Nmap扫描
