@@ -1,9 +1,12 @@
 ---
-title: "信息收集（2）：Banner识别、敏感目录"
+title: 信息收集（2）：Banner识别、敏感目录
 published: 2023-03-25T13:48:18+08:00
-category: "网络安全"
-tags: ["渗透测试", "信息收集"]
+category: 网络安全
+tags:
+  - 渗透测试
+  - 信息收集
 draft: false
+publish: true
 ---
 
 ## Banner识别
