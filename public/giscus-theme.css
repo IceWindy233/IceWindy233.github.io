@@ -1,0 +1,74 @@
+/* Custom Dark Obsidian Crimson theme for Giscus */
+main {
+  --color-prettylights-syntax-comment: #8b7e86;
+  --color-prettylights-syntax-constant: #f48ca3;
+  --color-prettylights-syntax-entity: #d7a6ff;
+  --color-prettylights-syntax-storage-modifier-import: #e8dfe3;
+  --color-prettylights-syntax-entity-tag: #8ee3c8;
+  --color-prettylights-syntax-keyword: #f06a88;
+  --color-prettylights-syntax-string: #a7d8ff;
+  --color-prettylights-syntax-variable: #ffbe8f;
+  --color-prettylights-syntax-brackethighlighter-unmatched: #f85149;
+
+  --color-btn-text: #f0e8ec;
+  --color-btn-bg: rgba(255, 255, 255, 0.06);
+  --color-btn-border: rgba(255, 255, 255, 0.1);
+  --color-btn-shadow: 0 0 transparent;
+  --color-btn-inset-shadow: 0 0 transparent;
+  --color-btn-hover-bg: rgba(240, 106, 136, 0.16);
+  --color-btn-hover-border: rgba(240, 106, 136, 0.36);
+  --color-btn-active-bg: rgba(240, 106, 136, 0.24);
+  --color-btn-active-border: rgba(240, 106, 136, 0.45);
+  --color-btn-selected-bg: rgba(240, 106, 136, 0.2);
+
+  --color-btn-primary-text: #ffffff;
+  --color-btn-primary-bg: #c84261;
+  --color-btn-primary-border: rgba(255, 255, 255, 0.12);
+  --color-btn-primary-shadow: 0 0 transparent;
+  --color-btn-primary-inset-shadow: 0 0 transparent;
+  --color-btn-primary-hover-bg: #dc4f70;
+  --color-btn-primary-hover-border: rgba(255, 255, 255, 0.16);
+  --color-btn-primary-selected-bg: #b33855;
+  --color-btn-primary-selected-shadow: 0 0 transparent;
+  --color-btn-primary-disabled-text: rgba(255, 255, 255, 0.5);
+  --color-btn-primary-disabled-bg: rgba(200, 66, 97, 0.45);
+  --color-btn-primary-disabled-border: transparent;
+
+  --color-action-list-item-default-hover-bg: rgba(255, 255, 255, 0.06);
+  --color-segmented-control-bg: rgba(255, 255, 255, 0.04);
+  --color-segmented-control-button-bg: rgba(240, 106, 136, 0.18);
+  --color-segmented-control-button-selected-border: rgba(240, 106, 136, 0.4);
+
+  --color-fg-default: #ece6e9;
+  --color-fg-muted: #a699a0;
+  --color-fg-subtle: #7f7279;
+
+  --color-canvas-default: transparent;
+  --color-canvas-overlay: #1d171c;
+  --color-canvas-inset: rgba(0, 0, 0, 0.25);
+  --color-canvas-subtle: rgba(255, 255, 255, 0.03);
+
+  --color-border-default: rgba(255, 255, 255, 0.09);
+  --color-border-muted: rgba(255, 255, 255, 0.06);
+
+  --color-neutral-muted: rgba(255, 255, 255, 0.08);
+  --color-accent-fg: #f06a88;
+  --color-accent-emphasis: #e05272;
+  --color-accent-muted: rgba(240, 106, 136, 0.36);
+  --color-accent-subtle: rgba(240, 106, 136, 0.12);
+
+  --color-success-fg: #5ec49f;
+  --color-attention-fg: #e6b85c;
+  --color-attention-muted: rgba(230, 184, 92, 0.35);
+  --color-attention-subtle: rgba(230, 184, 92, 0.12);
+  --color-danger-fg: #f27474;
+  --color-danger-muted: rgba(242, 116, 116, 0.35);
+  --color-danger-subtle: rgba(242, 116, 116, 0.12);
+
+  --color-primer-shadow-inset: 0 0 transparent;
+  --color-scale-gray-7: rgba(255, 255, 255, 0.12);
+  --color-scale-blue-8: rgba(240, 106, 136, 0.18);
+
+  --color-social-reaction-bg-hover: rgba(240, 106, 136, 0.14);
+  --color-social-reaction-bg-reacted-hover: rgba(240, 106, 136, 0.24);
+}

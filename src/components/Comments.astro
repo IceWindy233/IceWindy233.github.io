@@ -1,0 +1,70 @@
+---
+interface Props {
+	class?: string;
+}
+
+const { class: className } = Astro.props;
+const REPO = "IceWindy233/IceWindy233.github.io";
+const REPO_ID = "R_kgDOG9B7sA";
+const CATEGORY = "Announcements";
+const CATEGORY_ID = "DIC_kwDOG9B7sM4DOVXz";
+---
+<div class:list={["card-base px-5 md:px-8 py-6 mb-4 onload-animation", className]}>
+	<div class="flex items-center gap-2 mb-4">
+		<span class="w-[3px] h-4 rounded-full bg-[var(--primary)] shadow-[0_0_8px_var(--primary)]"></span>
+		<h2 class="font-semibold tracking-wide text-[0.95rem] text-neutral-900 dark:text-neutral-100">
+			评论
+		</h2>
+	</div>
+	<giscus-comments
+		data-repo={REPO}
+		data-repo-id={REPO_ID}
+		data-category={CATEGORY}
+		data-category-id={CATEGORY_ID}
+		class="block min-h-[120px]"
+	></giscus-comments>
+</div>
+
+<script>
+	class GiscusComments extends HTMLElement {
+		connectedCallback() {
+			// Avoid duplicate mounts
+			if (this.querySelector("script[src*='giscus.app']") || this.querySelector("iframe.giscus-frame")) {
+				return;
+			}
+
+			const repo = this.dataset.repo || "";
+			const repoId = this.dataset.repoId || "";
+			const category = this.dataset.category || "";
+			const categoryId = this.dataset.categoryId || "";
+			if (!repo || !repoId || !categoryId) return;
+
+			const isProdHost = window.location.hostname === "www.icewindy.cn";
+			const theme = isProdHost
+				? "https://www.icewindy.cn/giscus-theme.css"
+				: "noborder_dark";
+
+			const script = document.createElement("script");
+			script.src = "https://giscus.app/client.js";
+			script.async = true;
+			script.crossOrigin = "anonymous";
+			script.setAttribute("data-repo", repo);
+			script.setAttribute("data-repo-id", repoId);
+			script.setAttribute("data-category", category);
+			script.setAttribute("data-category-id", categoryId);
+			script.setAttribute("data-mapping", "pathname");
+			script.setAttribute("data-strict", "0");
+			script.setAttribute("data-reactions-enabled", "1");
+			script.setAttribute("data-emit-metadata", "0");
+			script.setAttribute("data-input-position", "top");
+			script.setAttribute("data-theme", theme);
+			script.setAttribute("data-lang", "zh-CN");
+			script.setAttribute("data-loading", "lazy");
+			this.appendChild(script);
+		}
+	}
+
+	if (!customElements.get("giscus-comments")) {
+		customElements.define("giscus-comments", GiscusComments);
+	}
+</script>
