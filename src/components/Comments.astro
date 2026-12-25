@@ -1,9 +1,10 @@
 ---
 interface Props {
 	class?: string;
+	heading?: string;
 }
 
-const { class: className } = Astro.props;
+const { class: className, heading = "评论" } = Astro.props;
 const REPO = "IceWindy233/IceWindy233.github.io";
 const REPO_ID = "R_kgDOG9B7sA";
 const CATEGORY = "Announcements";
@@ -13,7 +14,7 @@ const CATEGORY_ID = "DIC_kwDOG9B7sM4DOVXz";
 	<div class="flex items-center gap-2 mb-4">
 		<span class="w-[3px] h-4 rounded-full bg-[var(--primary)] shadow-[0_0_8px_var(--primary)]"></span>
 		<h2 class="font-semibold tracking-wide text-[0.95rem] text-neutral-900 dark:text-neutral-100">
-			评论
+			{heading}
 		</h2>
 	</div>
 	<giscus-comments

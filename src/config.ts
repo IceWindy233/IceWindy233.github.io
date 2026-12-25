@@ -10,6 +10,12 @@ import { LinkPreset } from "./types/config";
 export const siteConfig: SiteConfig = {
 	title: "IceWindy's Blog",
 	subtitle: "Day Dream and Future",
+	subtitles: [
+		"Day Dream and Future",
+		"Stay Curious · Keep Building",
+		"Notes on Security, Code & AI",
+		"Quietly Writing in the Dark",
+	],
 	lang: "zh_CN", // Language code, e.g. 'en', 'zh_CN', 'ja', etc.
 	themeColor: {
 		hue: 355, // Default hue for the theme color (Remilia scarlet-crimson)
@@ -52,7 +58,7 @@ export const navBarConfig: NavBarConfig = {
 export const profileConfig: ProfileConfig = {
 	avatar: "assets/images/avatar.jpg", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
 	name: "IceWindy",
-	bio: "Day Dream and Future",
+	bio: "写代码，记笔记，偶尔做梦。",
 	links: [
 		{
 			name: "GitHub",
