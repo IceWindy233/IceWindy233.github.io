@@ -1,0 +1,137 @@
+---
+import type { MarkdownHeading } from "astro";
+import { Icon } from "astro-icon/components";
+import { siteConfig } from "../../config";
+import { url } from "../../utils/url-utils";
+
+interface Props {
+	headings?: MarkdownHeading[];
+}
+
+const { headings = [] } = Astro.props;
+const isPostsRoute = Astro.url.pathname.startsWith(url("/posts/"));
+
+let minDepth = 10;
+for (const h of headings) {
+	minDepth = Math.min(minDepth, h.depth);
+}
+const maxLevel = siteConfig.toc.depth;
+const visibleHeadings = isPostsRoute
+	? headings.filter((h) => h.depth < minDepth + maxLevel)
+	: [];
+
+const removeTrailingHash = (text: string) =>
+	text.endsWith("#") ? text.slice(0, -1).trim() : text;
+---
+{visibleHeadings.length > 0 && (
+	<mobile-toc class="lg:hidden">
+		<button
+			type="button"
+			data-toc-toggle
+			aria-label="打开文章目录"
+			aria-expanded="false"
+			class="fixed right-4 bottom-6 z-50 h-11 w-11 rounded-2xl navbar-glass flex items-center justify-center text-[var(--primary)] active:scale-90 transition"
+		>
+			<Icon name="material-symbols:toc-rounded" class="text-[1.45rem]" />
+		</button>
+
+		<div
+			data-toc-backdrop
+			class="fixed inset-0 z-50 bg-black/50 backdrop-blur-[2px] opacity-0 pointer-events-none transition-opacity duration-200"
+		></div>
+
+		<div
+			data-toc-drawer
+			class="fixed inset-x-3 bottom-4 z-50 max-h-[62vh] flex flex-col rounded-2xl navbar-glass opacity-0 translate-y-4 pointer-events-none transition-all duration-200"
+			role="dialog"
+			aria-label="文章目录"
+		>
+			<div class="flex items-center justify-between px-4 py-3 border-b border-[var(--card-border)] shrink-0">
+				<div class="flex items-center gap-2 font-semibold text-sm text-neutral-900 dark:text-neutral-100">
+					<span class="w-[3px] h-4 rounded-full bg-[var(--primary)] shadow-[0_0_8px_var(--primary)]"></span>
+					<span>文章目录</span>
+				</div>
+				<button
+					type="button"
+					data-toc-close
+					aria-label="关闭目录"
+					class="btn-plain rounded-lg h-8 w-8"
+				>
+					<Icon name="material-symbols:close-rounded" class="text-lg" />
+				</button>
+			</div>
+			<nav class="p-3 overflow-y-auto flex flex-col gap-0.5" aria-label="移动端文章目录">
+				{visibleHeadings.map((h) => (
+					<a
+						href={`#${h.slug}`}
+						class:list={[
+							"block py-2 px-3 rounded-xl text-sm leading-snug transition",
+							"text-black/70 dark:text-white/70 active:bg-black/[0.06] dark:active:bg-white/[0.06] hover:text-[var(--primary)]",
+							{
+								"font-medium": h.depth === minDepth,
+								"pl-6 text-[0.85rem]": h.depth === minDepth + 1,
+								"pl-9 text-[0.8rem] text-black/50 dark:text-white/50": h.depth >= minDepth + 2,
+							},
+						]}
+					>
+						{removeTrailingHash(h.text)}
+					</a>
+				))}
+			</nav>
+		</div>
+	</mobile-toc>
+)}
+
+<script>
+	class MobileTOC extends HTMLElement {
+		toggleBtn: HTMLButtonElement | null = null;
+		closeBtn: HTMLButtonElement | null = null;
+		backdrop: HTMLElement | null = null;
+		drawer: HTMLElement | null = null;
+		isOpen = false;
+
+		open = () => {
+			this.isOpen = true;
+			this.toggleBtn?.setAttribute("aria-expanded", "true");
+			this.backdrop?.classList.remove("opacity-0", "pointer-events-none");
+			this.drawer?.classList.remove("opacity-0", "translate-y-4", "pointer-events-none");
+		};
+
+		close = () => {
+			this.isOpen = false;
+			this.toggleBtn?.setAttribute("aria-expanded", "false");
+			this.backdrop?.classList.add("opacity-0", "pointer-events-none");
+			this.drawer?.classList.add("opacity-0", "translate-y-4", "pointer-events-none");
+		};
+
+		toggle = () => {
+			if (this.isOpen) this.close();
+			else this.open();
+		};
+
+		connectedCallback() {
+			this.toggleBtn = this.querySelector("[data-toc-toggle]");
+			this.closeBtn = this.querySelector("[data-toc-close]");
+			this.backdrop = this.querySelector("[data-toc-backdrop]");
+			this.drawer = this.querySelector("[data-toc-drawer]");
+
+			this.toggleBtn?.addEventListener("click", this.toggle);
+			this.closeBtn?.addEventListener("click", this.close);
+			this.backdrop?.addEventListener("click", this.close);
+
+			for (const a of this.querySelectorAll("a[href^='#']")) {
+				a.addEventListener("click", this.close);
+			}
+		}
+
+		disconnectedCallback() {
+			this.toggleBtn?.removeEventListener("click", this.toggle);
+			this.closeBtn?.removeEventListener("click", this.close);
+			this.backdrop?.removeEventListener("click", this.close);
+		}
+	}
+
+	if (!customElements.get("mobile-toc")) {
+		customElements.define("mobile-toc", MobileTOC);
+	}
+</script>

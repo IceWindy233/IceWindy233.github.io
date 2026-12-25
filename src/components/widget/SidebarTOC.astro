@@ -1,0 +1,129 @@
+---
+import type { MarkdownHeading } from "astro";
+import { siteConfig } from "../../config";
+import { url } from "../../utils/url-utils";
+
+interface Props {
+	headings?: MarkdownHeading[];
+}
+
+const { headings = [] } = Astro.props;
+const isPostsRoute = Astro.url.pathname.startsWith(url("/posts/"));
+
+let minDepth = 10;
+for (const h of headings) {
+	minDepth = Math.min(minDepth, h.depth);
+}
+const maxLevel = siteConfig.toc.depth;
+const visibleHeadings = isPostsRoute
+	? headings.filter((h) => h.depth < minDepth + maxLevel)
+	: [];
+
+const removeTrailingHash = (text: string) =>
+	text.endsWith("#") ? text.slice(0, -1).trim() : text;
+---
+{visibleHeadings.length > 0 && (
+	<div class="card-base pb-3 onload-animation" style="animation-delay: 120ms">
+		<div class="font-semibold tracking-wide transition text-[0.95rem] text-neutral-900 dark:text-neutral-100 relative ml-7 mt-4 mb-2
+			before:w-[3px] before:h-4 before:rounded-full before:bg-[var(--primary)]
+			before:shadow-[0_0_8px_var(--primary)]
+			before:absolute before:left-[-14px] before:top-[4px]">
+			目录
+		</div>
+		<sidebar-toc class="block px-3 max-h-[42vh] overflow-y-auto hide-scrollbar">
+			<nav class="flex flex-col gap-0.5" aria-label="文章目录">
+				{visibleHeadings.map((h) => (
+					<a
+						href={`#${h.slug}`}
+						class:list={[
+							"sidebar-toc-link block py-1.5 px-2.5 rounded-lg text-[0.8rem] leading-snug transition border-l-2 border-transparent",
+							"text-black/55 dark:text-white/55 hover:text-[var(--primary)] hover:bg-black/[0.03] dark:hover:bg-white/[0.04]",
+							{
+								"font-medium": h.depth === minDepth,
+								"pl-5": h.depth === minDepth + 1,
+								"pl-8 text-[0.76rem]": h.depth >= minDepth + 2,
+							},
+						]}
+					>
+						<span class="line-clamp-2">{removeTrailingHash(h.text)}</span>
+					</a>
+				))}
+			</nav>
+		</sidebar-toc>
+	</div>
+)}
+
+<style>
+	.sidebar-toc-link.is-active {
+		color: var(--primary);
+		border-left-color: var(--primary);
+		background: color-mix(in oklch, var(--primary) 10%, transparent);
+	}
+</style>
+
+<script>
+	class SidebarTOC extends HTMLElement {
+		observer: IntersectionObserver | null = null;
+		links: HTMLAnchorElement[] = [];
+		linkMap = new Map<string, HTMLAnchorElement>();
+		headings: HTMLElement[] = [];
+
+		connectedCallback() {
+			// Delay slightly so Swup/onload animations settle
+			requestAnimationFrame(() => this.init());
+		}
+
+		init() {
+			this.links = Array.from(this.querySelectorAll<HTMLAnchorElement>("a[href^='#']"));
+			if (this.links.length === 0) return;
+
+			this.linkMap.clear();
+			this.headings = [];
+			for (const link of this.links) {
+				const id = decodeURIComponent(link.hash.slice(1));
+				const target = document.getElementById(id);
+				if (target) {
+					this.headings.push(target);
+					this.linkMap.set(id, link);
+				}
+			}
+			if (this.headings.length === 0) return;
+
+			this.observer = new IntersectionObserver(
+				(entries) => {
+					const visible = entries
+						.filter((e) => e.isIntersecting)
+						.sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+					if (visible.length > 0) {
+						this.setActive(visible[0].target.id);
+					}
+				},
+				{ rootMargin: "-10% 0px -70% 0px", threshold: 0 },
+			);
+
+			for (const h of this.headings) {
+				this.observer.observe(h);
+			}
+			this.setActive(this.headings[0].id);
+		}
+
+		setActive(id: string) {
+			for (const link of this.links) {
+				link.classList.remove("is-active");
+			}
+			const active = this.linkMap.get(id);
+			if (active) {
+				active.classList.add("is-active");
+				active.scrollIntoView({ block: "nearest", behavior: "smooth" });
+			}
+		}
+
+		disconnectedCallback() {
+			this.observer?.disconnect();
+		}
+	}
+
+	if (!customElements.get("sidebar-toc")) {
+		customElements.define("sidebar-toc", SidebarTOC);
+	}
+</script>

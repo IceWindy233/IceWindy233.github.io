@@ -112,3 +112,21 @@ export async function getCategoryList(): Promise<Category[]> {
 	}
 	return ret;
 }
+
+export async function getSeriesPosts(
+	seriesName: string,
+): Promise<CollectionEntry<"posts">[]> {
+	if (!seriesName) return [];
+	const allBlogPosts = await getCollection<"posts">("posts", ({ data }) => {
+		const isPublished = import.meta.env.PROD ? data.draft !== true : true;
+		return isPublished && data.series === seriesName;
+	});
+
+	return allBlogPosts.sort((a, b) => {
+		const diff =
+			new Date(a.data.published).getTime() -
+			new Date(b.data.published).getTime();
+		if (diff !== 0) return diff;
+		return a.data.title.localeCompare(b.data.title, "zh-CN", { numeric: true });
+	});
+}

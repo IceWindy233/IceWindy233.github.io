@@ -7,6 +7,7 @@ tags:
   - SQL注入
 draft: false
 publish: true
+series: "SQL 注入体系"
 ---
 
 除了在页面查询数据库内容外，SQL注入还有另外一种利用方式：利用MySQL在服务器的写权限，上传我们的文件，以达到拿到Web Shell的目的。

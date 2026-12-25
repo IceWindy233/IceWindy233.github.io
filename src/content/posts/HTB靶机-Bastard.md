@@ -7,6 +7,7 @@ tags:
   - 渗透测试
 draft: false
 publish: true
+series: "HTB 靶机复盘"
 ---
 
 ## 连接到HackTheBox

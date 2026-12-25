@@ -6,6 +6,7 @@ tags:
   - 网络基础
 draft: false
 publish: true
+series: "网络安全入门"
 ---
 
 ## PKI

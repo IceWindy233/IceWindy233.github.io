@@ -6,6 +6,7 @@ tags:
   - LLM推理
 draft: false
 publish: true
+series: "minivllm 学习记录"
 ---
 
 # Transformer推理基础

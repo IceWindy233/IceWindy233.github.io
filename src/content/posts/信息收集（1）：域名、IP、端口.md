@@ -7,6 +7,7 @@ tags:
   - 信息收集
 draft: false
 publish: true
+series: "渗透测试信息收集"
 ---
 
 ## 前期信息收集

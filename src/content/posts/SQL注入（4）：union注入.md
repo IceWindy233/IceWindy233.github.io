@@ -7,6 +7,7 @@ tags:
   - SQL注入
 draft: false
 publish: true
+series: "SQL 注入体系"
 ---
 
 在我们上一笔记中，我们作出了一次最基础的UNION注入，我们需要用UNION注入来获取一些更有用的信息。

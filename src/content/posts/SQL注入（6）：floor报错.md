@@ -7,6 +7,7 @@ tags:
   - SQL注入
 draft: false
 publish: true
+series: "SQL 注入体系"
 ---
 
 ## 涉及到的函数

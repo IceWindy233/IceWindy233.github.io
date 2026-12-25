@@ -6,6 +6,7 @@ tags:
   - Java
 draft: false
 publish: true
+series: "Java 基础笔记"
 ---
 
 ## 包装类

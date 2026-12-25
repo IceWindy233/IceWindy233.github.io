@@ -7,6 +7,7 @@ tags:
   - JavaScript
 draft: false
 publish: true
+series: "Vue.js 开发入门"
 ---
 
 我们这里继续使用蛋老师的例子

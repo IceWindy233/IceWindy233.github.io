@@ -119,5 +119,32 @@
         overflow-x: auto;
         margin: 1em 0;
     }
+
+    .mermaid-block {
+        margin: 1.5rem 0;
+        padding: 1.25rem;
+        border-radius: 0.75rem;
+        background: var(--codeblock-bg);
+        border: 1px solid var(--card-border);
+        overflow-x: auto;
+        display: flex;
+        justify-content: center;
+    }
+
+    .mermaid-block pre.mermaid {
+        background: transparent !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .mermaid-block svg {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
     
 }

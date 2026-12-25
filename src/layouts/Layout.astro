@@ -134,6 +134,7 @@ const bannerOffset =
 	<body class=" min-h-screen transition " class:list={[{"lg:is-home": isHomePage, "enable-banner": enableBanner}]}
 		  data-overlayscrollbars-initialize
 	>
+		<div id="reading-progress" aria-hidden="true" class="fixed top-0 left-0 h-[2px] w-full z-[60] pointer-events-none origin-left scale-x-0 bg-[var(--primary)] shadow-[0_0_10px_var(--primary)] transition-opacity duration-200 opacity-0"></div>
 		<ConfigCarrier></ConfigCarrier>
 		<slot />
 
@@ -261,7 +262,7 @@ function setClickOutsideToClose(panel: string, ignores: string[]) {
 				return;
 			}
 		}
-		panelDom!.classList.add("float-panel-closed");
+		panelDom?.classList.add("float-panel-closed");
 	});
 }
 setClickOutsideToClose("display-setting", ["display-setting", "display-settings-switch"])
@@ -423,6 +424,7 @@ const setup = () => {
 		if (heightExtend) {
 			heightExtend.classList.remove('hidden')
 		}
+		updateReadingProgress()
 	});
 	window.swup.hooks.on('visit:end', (_visit: {to: {url: string}}) => {
 		setTimeout(() => {
@@ -448,7 +450,37 @@ if (window?.swup?.hooks) {
 let backToTopBtn = document.getElementById('back-to-top-btn');
 let toc = document.getElementById('toc-wrapper');
 let navbar = document.getElementById('navbar-wrapper')
+let progressRaf = 0;
+
+function updateReadingProgress() {
+	const bar = document.getElementById('reading-progress');
+	if (!bar) return;
+	const postContainer = document.getElementById('post-container');
+	if (!postContainer) {
+		bar.classList.add('opacity-0');
+		bar.style.transform = 'scaleX(0)';
+		return;
+	}
+	const rect = postContainer.getBoundingClientRect();
+	const scrollable = Math.max(1, postContainer.offsetHeight - window.innerHeight * 0.65);
+	const passed = Math.max(0, -rect.top + window.innerHeight * 0.25);
+	const ratio = Math.min(1, passed / scrollable);
+	bar.classList.remove('opacity-0');
+	bar.style.transform = `scaleX(${ratio.toFixed(4)})`;
+}
+
+function scheduleReadingProgress() {
+	if (progressRaf) return;
+	progressRaf = requestAnimationFrame(() => {
+		progressRaf = 0;
+		updateReadingProgress();
+	});
+}
+
+updateReadingProgress();
+
 function scrollFunction() {
+	scheduleReadingProgress();
 	let bannerHeight = window.innerHeight * (BANNER_HEIGHT / 100)
 
 	if (backToTopBtn) {
@@ -554,5 +586,65 @@ if (window.swup) {
 	setup()
 } else {
 	document.addEventListener("swup:enable", setup)
+}
+</script>
+
+<script>
+async function renderMermaidDiagrams() {
+	const nodes = document.querySelectorAll<HTMLElement>(".mermaid:not([data-processed='true'])");
+	if (nodes.length === 0) return;
+
+	const { default: mermaid } = await import("mermaid");
+	mermaid.initialize({
+		startOnLoad: false,
+		theme: "base",
+		securityLevel: "loose",
+		themeVariables: {
+			darkMode: true,
+			background: "transparent",
+			primaryColor: "#241920",
+			primaryTextColor: "#f3eef0",
+			primaryBorderColor: "#e05272",
+			secondaryColor: "#1d161b",
+			secondaryTextColor: "#e8dfe3",
+			secondaryBorderColor: "#a8445c",
+			tertiaryColor: "#171419",
+			tertiaryTextColor: "#f3eef0",
+			lineColor: "#e05272",
+			textColor: "#f3eef0",
+			edgeLabelBackground: "#171419",
+			nodeBorder: "#e05272",
+			clusterBkg: "#1a1419",
+			clusterBorder: "#6b3243",
+			fontFamily: "Roboto, PingFang SC, Hiragino Sans GB, Noto Sans SC, sans-serif",
+		},
+	});
+
+	for (let i = 0; i < nodes.length; i++) {
+		const el = nodes[i];
+		const code = el.textContent?.trim() || "";
+		if (!code) continue;
+		try {
+			const { svg } = await mermaid.render(`mermaid-svg-${Date.now()}-${i}`, code);
+			el.innerHTML = svg;
+			el.setAttribute("data-processed", "true");
+		} catch (err) {
+			console.error("Mermaid render error:", err);
+		}
+	}
+}
+
+renderMermaidDiagrams();
+
+const setupMermaidSwup = () => {
+	window.swup.hooks.on("page:view", () => {
+		renderMermaidDiagrams();
+	});
+};
+
+if (window.swup?.hooks) {
+	setupMermaidSwup();
+} else {
+	document.addEventListener("swup:enable", setupMermaidSwup);
 }
 </script>

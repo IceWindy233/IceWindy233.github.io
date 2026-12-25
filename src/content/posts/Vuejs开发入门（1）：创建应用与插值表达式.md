@@ -7,6 +7,7 @@ tags:
   - JavaScript
 draft: false
 publish: true
+series: "Vue.js 开发入门"
 ---
 
 开发入门的代码示例来源于

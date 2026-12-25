@@ -7,6 +7,7 @@ tags:
   - Android逆向
 draft: false
 publish: true
+series: "Android 逆向"
 ---
 
 ## APK文件结构

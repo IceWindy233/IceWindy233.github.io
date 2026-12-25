@@ -21,6 +21,9 @@ import { AdmonitionComponent } from "./src/plugins/rehype-component-admonition.m
 import { GithubCardComponent } from "./src/plugins/rehype-component-github-card.mjs";
 import { parseDirectiveNode } from "./src/plugins/remark-directive-rehype.js";
 import { remarkExcerpt } from "./src/plugins/remark-excerpt.js";
+import { remarkMermaid } from "./src/plugins/remark-mermaid.mjs";
+import { remarkObsidianCallouts } from "./src/plugins/remark-obsidian-callouts.mjs";
+import { remarkObsidianWikilinks } from "./src/plugins/remark-obsidian-wikilinks.mjs";
 import { remarkReadingTime } from "./src/plugins/remark-reading-time.mjs";
 import { pluginCustomCopyButton } from "./src/plugins/expressive-code/custom-copy-button.js";
 
@@ -38,7 +41,7 @@ export default defineConfig({
 			animationClass: "transition-swup-", // see https://swup.js.org/options/#animationselector
 			// the default value `transition-` cause transition delay
 			// when the Tailwind class `transition-all` is used
-			containers: ["main", "#toc"],
+			containers: ["main", "#toc", "#sidebar-toc", "#mobile-toc"],
 			smoothScrolling: true,
 			cache: true,
 			preload: true,
@@ -121,9 +124,12 @@ export default defineConfig({
 	],
 	markdown: {
 		remarkPlugins: [
+			remarkMermaid,
 			remarkMath,
 			remarkReadingTime,
 			remarkExcerpt,
+			remarkObsidianWikilinks,
+			remarkObsidianCallouts,
 			remarkGithubAdmonitionsToDirectives,
 			remarkDirective,
 			remarkSectionize,

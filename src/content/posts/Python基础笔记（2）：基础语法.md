@@ -6,6 +6,7 @@ tags:
   - Python
 draft: false
 publish: true
+series: "Python 基础笔记"
 ---
 
 ## 标识符

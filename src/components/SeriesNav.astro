@@ -1,0 +1,99 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { getPostUrlBySlug } from "@utils/url-utils";
+import { Icon } from "astro-icon/components";
+
+interface Props {
+	series: string;
+	currentSlug: string;
+	posts: CollectionEntry<"posts">[];
+}
+
+const { series, currentSlug, posts } = Astro.props;
+const currentIndex = posts.findIndex((p) => p.slug === currentSlug);
+const prevPost = currentIndex > 0 ? posts[currentIndex - 1] : null;
+const nextPost =
+	currentIndex >= 0 && currentIndex < posts.length - 1
+		? posts[currentIndex + 1]
+		: null;
+---
+{posts.length > 1 && currentIndex >= 0 && (
+	<details class="series-nav group mb-6 rounded-xl border border-[var(--card-border)] bg-black/[0.03] dark:bg-white/[0.025] overflow-hidden onload-animation">
+		<summary class="flex items-center justify-between gap-3 px-4 py-3 cursor-pointer select-none list-none focus:outline-none focus-visible:ring-1 focus-visible:ring-[var(--primary)] hover:bg-black/[0.03] dark:hover:bg-white/[0.03] transition">
+			<div class="flex items-center gap-2.5 min-w-0">
+				<Icon name="material-symbols:collections-bookmark-outline-rounded" class="text-[1.15rem] text-[var(--primary)] shrink-0" />
+				<span class="font-semibold text-sm text-neutral-900 dark:text-neutral-100 truncate">
+					{series}
+				</span>
+				<span class="shrink-0 px-2 py-0.5 rounded-full text-[0.7rem] font-medium tabular-nums bg-[color-mix(in_oklch,var(--primary)_14%,transparent)] text-[var(--primary)]">
+					第 {currentIndex + 1} / {posts.length} 篇
+				</span>
+			</div>
+			<Icon
+				name="material-symbols:expand-more-rounded"
+				class="text-xl text-black/45 dark:text-white/45 shrink-0 transition-transform duration-200 group-open:rotate-180"
+			/>
+		</summary>
+
+		<div class="border-t border-[var(--card-border)] px-3 py-2">
+			<ol class="flex flex-col gap-0.5 max-h-64 overflow-y-auto hide-scrollbar">
+				{posts.map((post, idx) => {
+					const isCurrent = post.slug === currentSlug;
+					const num = String(idx + 1).padStart(2, "0");
+					return (
+						<li>
+							{isCurrent ? (
+								<div class="flex items-center justify-between gap-2 px-2.5 py-1.5 rounded-lg bg-[color-mix(in_oklch,var(--primary)_12%,transparent)] text-[var(--primary)] text-sm font-medium">
+									<div class="flex items-center gap-2 min-w-0">
+										<span class="text-xs tabular-nums opacity-75 shrink-0">{num}</span>
+										<span class="truncate">{post.data.title}</span>
+									</div>
+									<span class="text-[0.65rem] px-1.5 py-0.5 rounded bg-[color-mix(in_oklch,var(--primary)_18%,transparent)] shrink-0">
+										当前
+									</span>
+								</div>
+							) : (
+								<a
+									href={getPostUrlBySlug(post.slug)}
+									class="flex items-center gap-2 px-2.5 py-1.5 rounded-lg text-sm text-black/65 dark:text-white/65 hover:text-[var(--primary)] hover:bg-black/[0.03] dark:hover:bg-white/[0.04] transition"
+								>
+									<span class="text-xs tabular-nums text-black/35 dark:text-white/35 shrink-0">{num}</span>
+									<span class="truncate">{post.data.title}</span>
+								</a>
+							)}
+						</li>
+					);
+				})}
+			</ol>
+
+			{(prevPost || nextPost) && (
+				<div class="mt-2 pt-2 border-t border-black/[0.06] dark:border-white/[0.06] flex flex-col sm:flex-row justify-between gap-2 text-xs">
+					{prevPost ? (
+						<a
+							href={getPostUrlBySlug(prevPost.slug)}
+							class="flex items-center gap-1 text-black/55 dark:text-white/55 hover:text-[var(--primary)] transition truncate"
+						>
+							<Icon name="material-symbols:chevron-left-rounded" class="text-base shrink-0" />
+							<span class="truncate">上一篇：{prevPost.data.title}</span>
+						</a>
+					) : <span />}
+					{nextPost ? (
+						<a
+							href={getPostUrlBySlug(nextPost.slug)}
+							class="flex items-center justify-end gap-1 text-black/55 dark:text-white/55 hover:text-[var(--primary)] transition truncate sm:text-right"
+						>
+							<span class="truncate">下一篇：{nextPost.data.title}</span>
+							<Icon name="material-symbols:chevron-right-rounded" class="text-base shrink-0" />
+						</a>
+					) : <span />}
+				</div>
+			)}
+		</div>
+	</details>
+)}
+
+<style>
+	.series-nav summary::-webkit-details-marker {
+		display: none;
+	}
+</style>

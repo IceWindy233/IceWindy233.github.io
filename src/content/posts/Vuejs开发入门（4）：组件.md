@@ -7,6 +7,7 @@ tags:
   - JavaScript
 draft: false
 publish: true
+series: "Vue.js 开发入门"
 ---
 
 在Vue的createApp方法中，除了`data(){}`存放映射到页面的值、`computed`存放方法，还有一个属性`template`，这个属性说白了就是用来写HTML文件的。

@@ -2,10 +2,11 @@
 import path from "node:path";
 import License from "@components/misc/License.astro";
 import Markdown from "@components/misc/Markdown.astro";
+import SeriesNav from "@components/SeriesNav.astro";
 import I18nKey from "@i18n/i18nKey";
 import { i18n } from "@i18n/translation";
 import MainGridLayout from "@layouts/MainGridLayout.astro";
-import { getSortedPosts } from "@utils/content-utils";
+import { getSeriesPosts, getSortedPosts } from "@utils/content-utils";
 import { getDir, getPostUrlBySlug } from "@utils/url-utils";
 import { Icon } from "astro-icon/components";
 import { licenseConfig } from "src/config";
@@ -26,6 +27,9 @@ const { entry } = Astro.props;
 const { Content, headings } = await entry.render();
 
 const { remarkPluginFrontmatter } = await entry.render();
+const seriesPosts = entry.data.series
+	? await getSeriesPosts(entry.data.series)
+	: [];
 
 const jsonLd = {
 	"@context": "https://schema.org",
@@ -101,6 +105,10 @@ const jsonLd = {
                 <ImageWrapper id="post-cover" src={entry.data.image} basePath={path.join("content/posts/", getDir(entry.id))} class="mb-8 rounded-xl banner-container onload-animation"/>
             }
 
+
+            {entry.data.series && seriesPosts.length > 1 && (
+                <SeriesNav series={entry.data.series} currentSlug={entry.slug} posts={seriesPosts} />
+            )}
 
             <Markdown class="mb-6 markdown-content onload-animation">
                 <Content />

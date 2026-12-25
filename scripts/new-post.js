@@ -101,6 +101,7 @@ title: ${JSON.stringify(cleanTitle)}
 published: ${getLocalIsoTimestamp()}
 category: ${JSON.stringify(opts.category)}
 tags: ${tagsYaml}
+series: ""
 description: ""
 draft: ${opts.draft}
 ---

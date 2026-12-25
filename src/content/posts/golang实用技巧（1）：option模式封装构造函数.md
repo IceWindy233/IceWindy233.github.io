@@ -6,6 +6,7 @@ tags:
   - Go
 draft: false
 publish: true
+series: "Golang 基础笔记"
 ---
 
 **文章思路来源：**【优雅封装Go结构体构造函数】 https://www.bilibili.com/video/BV1ky4y1d7eT/?share_source=copy_web&vd_source=09bd1be8229f31f9b1fe4359ac7315ac

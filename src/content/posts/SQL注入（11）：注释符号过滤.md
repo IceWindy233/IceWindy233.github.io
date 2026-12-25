@@ -7,6 +7,7 @@ tags:
   - SQL注入
 draft: false
 publish: true
+series: "SQL 注入体系"
 ---
 
 在我们注入的过程中，会遇到一些措施或者WAF对我们的注入进行拦截或者是使其失效。因此我们还需要了解如何绕过一些对我们SQL注入进行拦截的方法。

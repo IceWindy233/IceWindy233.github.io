@@ -6,6 +6,7 @@ tags:
   - Go
 draft: false
 publish: true
+series: "Golang 基础笔记"
 ---
 
 Go语言中没有“类”的概念，也不支持“类”的继承等面向对象的概念，它通过结构体的内嵌再配合接口比一般面向对象具有更高的扩展性和灵活性。
