@@ -202,10 +202,10 @@ const bannerOffset =
 	}
 	#sidebar {
 		min-width: 0;
-		max-height: 2000px;
+		visibility: visible;
 		transition: opacity 0.32s cubic-bezier(0.22, 1, 0.36, 1),
 					transform 0.48s cubic-bezier(0.22, 1, 0.36, 1),
-					max-height 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+					visibility 0s linear 0s,
 					margin-bottom 0.48s ease;
 	}
 	body.is-about #main-grid {
@@ -215,11 +215,43 @@ const bannerOffset =
 	}
 	body.is-about #sidebar {
 		opacity: 0;
+		visibility: hidden;
 		transform: translateX(-1.75rem) scale(0.96);
 		pointer-events: none;
-		overflow: hidden;
-		max-height: 0;
 		margin-bottom: 0;
+		transition: opacity 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+					transform 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+					visibility 0s linear 0.35s,
+					margin-bottom 0.48s ease;
+	}
+	@media (min-width: 1024px) {
+		body.is-about #sidebar {
+			position: absolute;
+			top: 0;
+			left: 1rem;
+			width: 17.5rem;
+			max-height: 100%;
+			overflow: hidden;
+		}
+	}
+	@media (max-width: 1023px) {
+		#sidebar {
+			max-height: 2000px;
+			transition: opacity 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+						transform 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+						visibility 0s linear 0s,
+						max-height 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+						margin-bottom 0.48s ease;
+		}
+		body.is-about #sidebar {
+			max-height: 0;
+			overflow: hidden;
+			transition: opacity 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+						transform 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+						visibility 0s linear 0.35s,
+						max-height 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+						margin-bottom 0.48s ease;
+		}
 	}
 	@media (prefers-reduced-motion: reduce) {
 		#main-grid, #sidebar {

@@ -13,7 +13,7 @@ interface Props {
 const { class: className, headings = [] } = Astro.props;
 ---
 <div id="sidebar" class:list={[className, "w-full"]}>
-    <div class="flex flex-col w-full gap-4 mb-4">
+    <div class="flex flex-col w-full gap-4 mb-4 onload-animation" style="animation-delay: 100ms">
         <Profile></Profile>
     </div>
     <div id="sidebar-sticky" class="transition-all duration-700 flex flex-col w-full gap-4 top-4 sticky">

@@ -67,6 +67,7 @@ const removeTrailingHash = (text: string) =>
 		links: HTMLAnchorElement[] = [];
 		linkMap = new Map<string, HTMLAnchorElement>();
 		headings: HTMLElement[] = [];
+		activeId: string | null = null;
 
 		connectedCallback() {
 			// Delay slightly so Swup/onload animations settle
@@ -101,20 +102,38 @@ const removeTrailingHash = (text: string) =>
 				{ rootMargin: "-10% 0px -70% 0px", threshold: 0 },
 			);
 
+			this.activeId = null;
 			for (const h of this.headings) {
 				this.observer.observe(h);
 			}
-			this.setActive(this.headings[0].id);
+			this.setActive(this.headings[0].id, false);
 		}
 
-		setActive(id: string) {
+		setActive(id: string, shouldScroll = true) {
+			if (this.activeId === id) return;
+			this.activeId = id;
+
 			for (const link of this.links) {
 				link.classList.remove("is-active");
 			}
 			const active = this.linkMap.get(id);
-			if (active) {
-				active.classList.add("is-active");
-				active.scrollIntoView({ block: "nearest", behavior: "smooth" });
+			if (!active) return;
+
+			active.classList.add("is-active");
+
+			if (!shouldScroll || this.offsetParent === null) return;
+			if (this.scrollHeight <= this.clientHeight) return;
+
+			const containerRect = this.getBoundingClientRect();
+			const activeRect = active.getBoundingClientRect();
+			const padding = 24;
+
+			if (activeRect.top < containerRect.top + padding) {
+				const targetTop = this.scrollTop + (activeRect.top - containerRect.top) - padding;
+				this.scrollTo({ top: Math.max(0, targetTop), behavior: "smooth" });
+			} else if (activeRect.bottom > containerRect.bottom - padding) {
+				const targetTop = this.scrollTop + (activeRect.bottom - containerRect.bottom) + padding;
+				this.scrollTo({ top: targetTop, behavior: "smooth" });
 			}
 		}
 
